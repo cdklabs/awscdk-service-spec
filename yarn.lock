@@ -101,9 +101,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@aws-sdk/client-schemas@npm:^3.1178.0":
-  version: 3.1178.0
-  resolution: "@aws-sdk/client-schemas@npm:3.1178.0"
+"@aws-sdk/client-schemas@npm:^3.1179.0":
+  version: 3.1179.0
+  resolution: "@aws-sdk/client-schemas@npm:3.1179.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/credential-provider-node": "npm:^3.972.99"
@@ -113,7 +113,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/916e725ece07cfc219a7a3c5e6e1c35e8f9f682f24b4533ff3db143416f8262b9b702d03c5a4b99fca4c71b1c4fd9e1f98589f76b351521e4b77ba6a6fae6ba1
+  checksum: 10c0/220018a70348cacede7b6eba4a75a70838cdbcdc675e56b5b7aff3d785a079f7a987aacbdf68109a98de2d1bcddb3dc74cbc558b41b7d14b07c7ee2d2b3d3bb2
   languageName: node
   linkType: hard
 
@@ -2683,7 +2683,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "awscdk-service-spec@workspace:."
   dependencies:
-    "@aws-sdk/client-schemas": "npm:^3.1178.0"
+    "@aws-sdk/client-schemas": "npm:^3.1179.0"
     "@stylistic/eslint-plugin": "npm:^3"
     "@types/node": "npm:^18"
     "@typescript-eslint/eslint-plugin": "npm:^8"
@@ -2698,7 +2698,7 @@ __metadata:
     node-fetch: "npm:^2"
     nx: "npm:^22.7.12"
     prettier: "npm:^2.8.8"
-    projen: "npm:^0.105.13"
+    projen: "npm:^0.105.14"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7000,9 +7000,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.13":
-  version: 0.105.13
-  resolution: "projen@npm:0.105.13"
+"projen@npm:^0.105.14":
+  version: 0.105.14
+  resolution: "projen@npm:0.105.14"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -7024,7 +7024,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/7f80d92a243bb2e6f89166faae411df0f4ea357d405ae24379cc6b750e8971169461f402c94d6d11212cba34bb619fe4ef972eaae210f06e069bf483e47b128a
+  checksum: 10c0/1da809da4f22bdacdf1d7917cafef9f0580b5311c798ac8663a0cd85b56b0b5cc9e6d27c374738a95e53791b0159f6702595704904ecd9c9339b80d98c8c704e
   languageName: node
   linkType: hard
 
