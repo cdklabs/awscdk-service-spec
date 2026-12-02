@@ -2698,7 +2698,7 @@ __metadata:
     node-fetch: "npm:^2"
     nx: "npm:^22.7.12"
     prettier: "npm:^2.8.8"
-    projen: "npm:^0.105.14"
+    projen: "npm:^0.105.15"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7000,9 +7000,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.14":
-  version: 0.105.14
-  resolution: "projen@npm:0.105.14"
+"projen@npm:^0.105.15":
+  version: 0.105.15
+  resolution: "projen@npm:0.105.15"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -7024,7 +7024,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/1da809da4f22bdacdf1d7917cafef9f0580b5311c798ac8663a0cd85b56b0b5cc9e6d27c374738a95e53791b0159f6702595704904ecd9c9339b80d98c8c704e
+  checksum: 10c0/3e2307f7d545066bab24b020b976e40290836ef3d56aa5b4031d4011555b50651cf169705e0173a8b954600fa70b4c5162f051f1b107e1745d4bf9da86843ba3
   languageName: node
   linkType: hard
 
