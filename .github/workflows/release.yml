@@ -53,7 +53,7 @@ jobs:
         run: corepack enable
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -243,7 +243,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-tskb_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -278,7 +278,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-tskb_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -330,7 +330,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-typewriter_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -365,7 +365,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-typewriter_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -417,7 +417,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.aws-cdk-service-spec-types_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -454,7 +454,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.aws-cdk-service-spec-types_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -506,7 +506,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.aws-cdk-service-spec-importers_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -544,7 +544,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.aws-cdk-service-spec-importers_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -596,7 +596,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.aws-cdk-aws-service-spec_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -634,7 +634,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.aws-cdk-aws-service-spec_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
