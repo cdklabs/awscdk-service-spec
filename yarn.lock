@@ -101,9 +101,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@aws-sdk/client-schemas@npm:^3.1188.0":
-  version: 3.1188.0
-  resolution: "@aws-sdk/client-schemas@npm:3.1188.0"
+"@aws-sdk/client-schemas@npm:^3.1189.0":
+  version: 3.1189.0
+  resolution: "@aws-sdk/client-schemas@npm:3.1189.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.4"
     "@aws-sdk/credential-provider-node": "npm:^3.972.102"
@@ -113,7 +113,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/068917ead8d236cee90cc10fb74e6debae5399dda099a3551d136fb9ee048505bda81dc2e248c4cb57879ac9702c7ea7375d8270da826f02fc9cc0b6101bc49f
+  checksum: 10c0/2f55f3abdcc728cf70096ce613f0bc0b79f17a156c0189ee6a01ef17c7d529a248b00fb614387504d1de0b03c41d3633bcd814677ed52e2a31b9fd2797f10343
   languageName: node
   linkType: hard
 
@@ -2654,7 +2654,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "awscdk-service-spec@workspace:."
   dependencies:
-    "@aws-sdk/client-schemas": "npm:^3.1188.0"
+    "@aws-sdk/client-schemas": "npm:^3.1189.0"
     "@stylistic/eslint-plugin": "npm:^3"
     "@types/node": "npm:^18"
     "@typescript-eslint/eslint-plugin": "npm:^8"
@@ -2669,7 +2669,7 @@ __metadata:
     node-fetch: "npm:^2"
     nx: "npm:^22.7.12"
     prettier: "npm:^2.8.8"
-    projen: "npm:^0.105.27"
+    projen: "npm:^0.105.31"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6978,9 +6978,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.27":
-  version: 0.105.27
-  resolution: "projen@npm:0.105.27"
+"projen@npm:^0.105.31":
+  version: 0.105.31
+  resolution: "projen@npm:0.105.31"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -7002,7 +7002,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/32e7a71b6b9dd4ae393784f196bc56235ff71929a02153553a8bc7d0871f223d873b640224677db8a0696a0f4ed81c38aa6250281e751390048c4cbd5674d378
+  checksum: 10c0/eea1849b4b51ff2628dda34ea0f20ae8ef94c1c149a83cfe30d91a6031d38b22a862bf535fa235ef23e8e1250ef57a2a563d630d9d3b33cf1b643155f310f20d
   languageName: node
   linkType: hard
 
