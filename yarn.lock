@@ -2669,7 +2669,7 @@ __metadata:
     node-fetch: "npm:^2"
     nx: "npm:^22.7.12"
     prettier: "npm:^2.8.8"
-    projen: "npm:^0.105.31"
+    projen: "npm:^0.105.33"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4207,13 +4207,6 @@ __metadata:
   dependencies:
     fast-deep-equal: "npm:^2.0.1"
   checksum: 10c0/3200148b8244081ac628e8044a3ba6c42bbe26542d1586b0e87221bff8d5ef58252a2dd846a709ff4683cf826e89123025c2708729933dde859430a40f0d321e
-  languageName: node
-  linkType: hard
-
-"fast-json-patch@npm:^3.1.2":
-  version: 3.1.2
-  resolution: "fast-json-patch@npm:3.1.2"
-  checksum: 10c0/502afeb726d7e5993b725641691a1929acac4177cfcba32571801d8ac7f6a8062564e6a7153f8726261a3b4c7bc3ef951652a7ec54d6299224c65e661e100b77
   languageName: node
   linkType: hard
 
@@ -6978,9 +6971,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.31":
-  version: 0.105.31
-  resolution: "projen@npm:0.105.31"
+"projen@npm:^0.105.33":
+  version: 0.105.33
+  resolution: "projen@npm:0.105.33"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -6990,7 +6983,7 @@ __metadata:
     conventional-changelog-config-spec: "npm:^2.1.0"
     dax: "npm:^0.50.2"
     fast-glob: "npm:^3.3.3"
-    fast-json-patch: "npm:^3.1.2"
+    fast-json-patch: "npm:^3.1.3"
     ini: "npm:^2.0.0"
     parse-conflict-json: "npm:^4.0.0"
     properties-file: "npm:^5.0.7"
@@ -7002,7 +6995,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/eea1849b4b51ff2628dda34ea0f20ae8ef94c1c149a83cfe30d91a6031d38b22a862bf535fa235ef23e8e1250ef57a2a563d630d9d3b33cf1b643155f310f20d
+  checksum: 10c0/fc12452a9f9cada2bba97707a000f158a2a91830177958a243ed9cc79317055bbb1bc8e6720cc49266cc3c7b5ea8752c88d2ae1ed3c2d08157b7e4d85a02deee
   languageName: node
   linkType: hard
 
