@@ -47,6 +47,10 @@ jobs:
         with:
           repository: aws/aws-cdk
           path: aws-cdk
+      - name: Hide tsconfig.json of drop-in @aws-cdk/aws-service-spec replacement
+        id: hide_tsconfig_json_of_drop-in_aws-cdk_aws-service-spec_replacement
+        run: rm -f tsconfig.json
+        working-directory: awscdk-service-spec/packages/@aws-cdk/aws-service-spec
       - name: Register drop-in @aws-cdk/aws-service-spec replacement
         id: register_drop-in_aws-cdk_aws-service-spec_replacement
         env:
@@ -59,6 +63,10 @@ jobs:
           COREPACK_ENABLE_PROJECT_SPEC: "0"
         run: yarn link "@aws-cdk/aws-service-spec"
         working-directory: aws-cdk
+      - name: Hide tsconfig.json of drop-in @aws-cdk/service-spec-types replacement
+        id: hide_tsconfig_json_of_drop-in_aws-cdk_service-spec-types_replacement
+        run: rm -f tsconfig.json
+        working-directory: awscdk-service-spec/packages/@aws-cdk/service-spec-types
       - name: Register drop-in @aws-cdk/service-spec-types replacement
         id: register_drop-in_aws-cdk_service-spec-types_replacement
         env:
@@ -79,5 +87,5 @@ jobs:
         working-directory: aws-cdk
       - name: Build aws/aws-cdk
         id: build_aws_aws-cdk
-        run: npx lerna run build --no-bail --scope aws-cdk-lib --scope @aws-cdk/mixins-preview --include-dependencies
+        run: npx nx run-many -t build -p aws-cdk-lib @aws-cdk/mixins-preview
         working-directory: aws-cdk
