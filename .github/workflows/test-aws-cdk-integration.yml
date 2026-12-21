@@ -79,5 +79,5 @@ jobs:
         working-directory: aws-cdk
       - name: Build aws/aws-cdk
         id: build_aws_aws-cdk
-        run: npx lerna run build --no-bail --scope aws-cdk-lib --scope @aws-cdk/mixins-preview --include-dependencies
+        run: npx nx run-many -t build -p aws-cdk-lib @aws-cdk/mixins-preview
         working-directory: aws-cdk
