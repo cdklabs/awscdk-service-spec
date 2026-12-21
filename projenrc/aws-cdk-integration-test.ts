@@ -115,6 +115,15 @@ function linkPackage(project: pj.Project, targetPath: string): pj.github.workflo
   const sourcePath = path.join(project.root.name, path.relative(project.root.outdir, project.outdir));
   return [
     {
+      // aws-cdk's build adds project references for any symlinked dependency that is a composite
+      // TypeScript project, parsing its tsconfig.json as plain JSON. Projen's tsconfig.json has a
+      // comment header (not valid JSON), and we want aws-cdk to consume our compiled .d.ts files
+      // rather than rebuild our sources, so remove it from the (already compiled) drop-in package.
+      name: `Hide tsconfig.json of drop-in ${project.name} replacement`,
+      workingDirectory: sourcePath,
+      run: 'rm -f tsconfig.json',
+    },
+    {
       name: `Register drop-in ${project.name} replacement`,
       workingDirectory: sourcePath,
       env: { COREPACK_ENABLE_PROJECT_SPEC: '0' },
